@@ -1,11 +1,11 @@
 A suite of **Python** scripts for various tasks:  
 (files/text manipulation, HTTP requests, file downloads, web parsers etc.)
 
-`/modules`  
+`/modules`
 - `file_system_functions` - Functions for retrieving of lists of filenames, paths, for removing files etc.
 - `general_functions` - Functions for regex search, filenames normalization
 
-`/audio`  
+`/audio`
 - `audio_fft_calc` - Gets FFT data for an audio file, builds graphs for frequency distribution
 - `audio_wave_plot` - Plots a graph for an audio wave in the time domain
 - `create_sine_wav` - Writes sine wave data to a wav file
@@ -15,7 +15,7 @@ A suite of **Python** scripts for various tasks:
 - `play_wave` - Plays a sine wave using `PyAudio`
 - `wav_extractor` - Extracts WAV audio data from a binary file
 
-`/scrapers`  
+`/scrapers`
 - `bankia_api` - Shows bank account balance and last operations
 - `file_downloader` - Downloads files from a server by direct links
 - `metaltabs_downloader` - Downloads tabs from metaltabs.org
@@ -25,10 +25,14 @@ A suite of **Python** scripts for various tasks:
 - `vimeo_downloader` - Downloads a mp4 video from vimeo.com
 - `web_scraper` - Generic web scraper template
 
-`/ai`  
+`/ai`
 - `copilot_rest` - Github Copilot REST tester
 
-`/rsa` - Example of REST endpoint requiring RSA certificate  
+`/telegram`
+- `download_files` - Downloads all files of given type from a channel
+- `snippets` - Utilities for getting information by channel
+
+`/rsa` - Example of REST endpoint requiring RSA certificate
 - generate a certificate and key with `gen.py`
 - run `server.py`
 - test the endpoint with `client.py` or with a REST call to `GET https://localhost:5000/items`
