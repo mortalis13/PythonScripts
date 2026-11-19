@@ -10,9 +10,12 @@ A suite of **Python** scripts for various tasks:
 - `audio_wave_plot` - Plots a graph for an audio wave in the time domain
 - `create_sine_wav` - Writes sine wave data to a wav file
 - `cue_split` - Splits FLAC, APE audio files by a CUE-file
-- `extract_audio_pcm` - Writes audio data from a .wav file as text
 - `fft_manual_calc` - Calculates FFT for an audio using the original algorithm
 - `play_wave` - Plays a sine wave using `PyAudio`
+
+`/extraction`
+- `extract_audio_pcm` - Writes audio data from a .wav file as text
+- `game_font_extractor` - Extracts fonts from the Assassin's Creed game data
 - `wav_extractor` - Extracts WAV audio data from a binary file
 
 `/scrapers`
