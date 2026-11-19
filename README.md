@@ -28,6 +28,12 @@ A suite of **Python** scripts for various tasks:
 - `vimeo_downloader` - Downloads a mp4 video from vimeo.com
 - `web_scraper` - Generic web scraper template
 
+`/video`
+- `cut_video_by_ranges` - Extracts selected chunks from a video and merges them into a new video file  
+- `m3u8_downloader` - Downloads an HLS (m3u8) stream and merges its segments into a single video file
+- `m3u_process` - Multiple tools to process or get data from m3u playlists
+- `youtube_api` - Gets information from YouTube channels  
+
 `/ai`
 - `copilot_rest` - Github Copilot REST tester
 
@@ -48,7 +54,6 @@ A suite of **Python** scripts for various tasks:
 `convert_encoding` - Converts text encoding for all files in a folder  
 `copy_files` - Batch copies files with a filter  
 `covid_stat_csv` - Shows world statistics on COVID-19 spread  
-`cut_video_by_ranges` - Extracts selected chunks from a video and merges them into a new video file  
 `directory_structure_duplicate` - Makes a duplicate of a folder tree without copying files  
 `dump_directory` - Recursively scans a directory and writes its structure to a text file  
 `dump_files` - Generates a flat files list for a directory  
@@ -69,7 +74,6 @@ A suite of **Python** scripts for various tasks:
 `torrent_parse` - Extracts a torrent file contents to a text file  
 `tumblr_api` - Basic usage of Tumblr API  
 `win_daily_uptime` - Prints total Windows uptime by day  
-`youtube_api` - Gets information from YouTube channels  
 
 
 ## Notes
