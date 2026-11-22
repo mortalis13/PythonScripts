@@ -19,6 +19,8 @@ A suite of **Python** scripts for various tasks:
 - `wav_extractor` - Extracts WAV audio data from a binary file
 
 `/scrapers`
+- `amazon_deals_scraper` - Extracts promotions from Amazon by a set of parameters
+- `amazon_search` - Searches Amazon marketplace by keywords and exports the result
 - `bankia_api` - Shows bank account balance and last operations
 - `file_downloader` - Downloads files from a server by direct links
 - `metaltabs_downloader` - Downloads tabs from metaltabs.org
