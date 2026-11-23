@@ -22,6 +22,7 @@ A suite of **Python** scripts for various tasks:
 - `amazon_deals_scraper` - Extracts promotions from Amazon by a set of parameters
 - `amazon_search` - Searches Amazon marketplace by keywords and exports the result
 - `bankia_api` - Shows bank account balance and last operations
+- `digikey_parser` - Extracts products data from DigiKey custom category filters
 - `file_downloader` - Downloads files from a server by direct links
 - `metaltabs_downloader` - Downloads tabs from metaltabs.org
 - `proxy_downloader` - Downloads a file through a proxy IP from a list
