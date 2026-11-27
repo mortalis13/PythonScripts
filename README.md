@@ -25,6 +25,7 @@ A suite of **Python** scripts for various tasks:
 - `digikey_parser` - Extracts products data from DigiKey custom category filters
 - `file_downloader` - Downloads files from a server by direct links
 - `metaltabs_downloader` - Downloads tabs from metaltabs.org
+- `pluto_tv_scraper` - Tools for processing Pluto TV channel streams
 - `proxy_downloader` - Downloads a file through a proxy IP from a list
 - `rapidgator_downloader` - Downloads a file from rapidgator.net by file ID
 - `tabs_downloader` - Downloader for Guitar Pro tabs from ultimate-guitar.com
