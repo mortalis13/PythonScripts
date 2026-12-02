@@ -24,6 +24,8 @@ A suite of **Python** scripts for various tasks:
 - `bankia_api` - Shows bank account balance and last operations
 - `digikey_parser` - Extracts products data from DigiKey custom category filters
 - `file_downloader` - Downloads files from a server by direct links
+- `game_extractor_catalog_downloader` - Downloads catalog of games supported on https://watto.org/game_extractor.html
+- `game_ost_downloader` - Downloads audio from Video Game Music website https://downloads.khinsider.com
 - `metaltabs_downloader` - Downloads tabs from metaltabs.org
 - `pluto_tv_scraper` - Tools for processing Pluto TV channel streams
 - `proxy_downloader` - Downloads a file through a proxy IP from a list
