@@ -1,11 +1,13 @@
-# Downloads a page with Google search results,
-# parses the HTML and prints the resulting URLs
+"""
+Downloads a page with Google search results,
+parses the HTML and prints the resulting URLs
 
-# pip install requests
-
+pip install requests
+"""
 import os
 import urllib.parse as urllib
 import lxml.html as lxml
+
 import requests
 
 SEARCH_TERM = 'fringe'

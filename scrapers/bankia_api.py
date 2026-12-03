@@ -1,8 +1,9 @@
-# Shows the account balance and last operations
-# using the GET/POST HTTP requests to a specific API
+"""
+Shows the account balance and last operations
+using the GET/POST HTTP requests to a specific API
 
-# pip install requests pycryptodome
-
+pip install requests pycryptodome
+"""
 import json
 import requests
 

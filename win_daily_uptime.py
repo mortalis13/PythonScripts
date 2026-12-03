@@ -1,10 +1,11 @@
-# Collects total OS uptime by day for the last N days
-# Uses Windows Event Log data for getting event IDs
-# 6005 (The Event log service was started.) and
-# 6006 (The Event log service was stopped.)
+"""
+Collects total OS uptime by day for the last N days
+Uses Windows Event Log data for getting event IDs
+6005 (The Event log service was started.) and
+6006 (The Event log service was stopped.)
 
-# pip install pywin32
-
+pip install pywin32
+"""
 import datetime
 from collections import defaultdict
 

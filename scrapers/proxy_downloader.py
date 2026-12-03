@@ -1,6 +1,8 @@
-# Downloads a file with direct connection 
-# or using a proxy from a proxy list
+"""
+Downloads a file with direct connection or using a proxy from a proxy list
 
+pip install requests
+"""
 import re
 import requests
 

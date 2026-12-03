@@ -1,9 +1,10 @@
-# Downloads a file from rapidgator.net using its API
-# Accepts file ID or the full link that includes file ID
-# Extracts rar archives and renames files if 'map' file with full names is present
+"""
+Downloads a file from rapidgator.net using its API
+Accepts file ID or the full link that includes file ID
+Extracts rar archives and renames files if 'map' file with full names is present
 
-# pip install requests rarfile
-
+pip install requests rarfile
+"""
 import os
 import re
 import sys

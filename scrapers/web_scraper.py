@@ -1,9 +1,10 @@
-# A web scraper template
-# Gets HTML code from a series of pages
-# and finds elements using jQuery selectors
+"""
+A web scraper template
+Gets HTML code from a series of pages
+and finds elements using jQuery selectors
 
-# pip install requests pyquery
-
+pip install requests pyquery
+"""
 import time
 from datetime import datetime
 

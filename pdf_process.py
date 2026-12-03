@@ -1,8 +1,9 @@
-# Retreives author and subject metadata from PDF files
-# and renames files according to a pattern
+"""
+Retreives author and subject metadata from PDF files
+and renames files according to a pattern
 
-# pip install pdfminer
-
+pip install pdfminer
+"""
 import os
 import sys
 

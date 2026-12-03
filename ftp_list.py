@@ -1,6 +1,7 @@
-# Writes list of files/folders in a FTP directory
-# Tries to convert names with non-UTF cyrillic characters
-
+"""
+Writes list of files/folders in a FTP directory
+Tries to convert names with non-UTF cyrillic characters
+"""
 import ftplib
 
 HOST = ''

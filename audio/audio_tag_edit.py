@@ -1,7 +1,8 @@
-# Edits mp3 tags for multiple files
+"""
+Edits mp3 tags for multiple files
 
-# pip install eyed3
-
+pip install eyed3
+"""
 import eyed3
 
 files = """

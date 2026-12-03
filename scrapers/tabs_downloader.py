@@ -1,7 +1,10 @@
-# Batch downloader for guitar tabs from ultimate-guitar.com
-# Needs text files with direct tabs urls generated in a separate script
-# Performs downloads by parts
+"""
+Batch downloader for guitar tabs from ultimate-guitar.com
+Needs text files with direct tabs urls generated in a separate script
+Performs downloads by parts
 
+pip install requests
+"""
 import os
 import time
 import random

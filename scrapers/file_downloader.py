@@ -1,9 +1,11 @@
-# Direct file downloader
-# Uses a text file with list of URLs
+"""
+Direct file downloader
+Uses a text file with list of URLs
 
-# pip install requests
-
-import requests, os
+pip install requests
+"""
+import os
+import requests
 
 from modules.file_system_functions import *
 from modules.general_functions import *

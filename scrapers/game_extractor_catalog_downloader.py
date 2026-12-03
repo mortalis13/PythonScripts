@@ -1,9 +1,10 @@
-# Downloads the specs.html pages for the games referenced on the Game Extractor main page
-# Only downloads new pages, not already present locally
-# Resulting index.html lists all the downloaded links
+"""
+Downloads the specs.html pages for the games referenced on the Game Extractor main page
+Only downloads new pages, not already present locally
+Resulting index.html lists all the downloaded links
 
-# pip install requests beautifulsoup4 playwright
-
+pip install requests beautifulsoup4 playwright
+"""
 import os
 import re
 import shutil

@@ -1,9 +1,11 @@
-# Gets information from YouTube channels
+"""
+Gets information from YouTube channels
 
-# Preparation, from https://developers.google.com/youtube/v3/quickstart/python
-# >> pip install --upgrade google-api-python-client google-auth-httplib2 google-auth-oauthlib
-# Download 'credentials.json' from 'https://console.developers.google.com -> Credentials -> OAuth'
+Preparation: https://developers.google.com/youtube/v3/quickstart/python
+Download 'credentials.json' from 'https://console.developers.google.com -> Credentials -> OAuth'
 
+pip install --upgrade google-api-python-client google-auth-httplib2 google-auth-oauthlib
+"""
 import os
 import pickle
 import json

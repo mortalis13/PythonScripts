@@ -1,7 +1,8 @@
-# Copies mp3 tags from files in one folder to the files with the same names in another folder
+"""
+Copies mp3 tags from files in one folder to the files with the same names in another folder
 
-# pip install eyed3
-
+pip install eyed3
+"""
 import os
 import eyed3
 

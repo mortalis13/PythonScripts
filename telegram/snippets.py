@@ -1,7 +1,10 @@
-# Various simple operations on channels
-# 
-# "sync" import is needed for the correct client functioning
+"""
+Various simple operations on channels
 
+"sync" import is needed for the correct client functioning
+
+pip install telethon
+"""
 from telethon import TelegramClient, sync
 from telethon.tl.functions.channels import GetFullChannelRequest
 

@@ -1,6 +1,8 @@
-# Gets a random album from a folder and copies it to another folder
-
-import random, shutil
+"""
+Gets a random album from a folder and copies it to another folder
+"""
+import random
+import shutil
 
 from modules.file_system_functions import *
 

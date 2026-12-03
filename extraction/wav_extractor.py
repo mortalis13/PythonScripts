@@ -1,19 +1,20 @@
-# Extracts WAV audio data from a binary file
-# Can be used with game resource files, 
-# where WAV audio is packed directly into binary files
-# (like in Overlord game .pvp files)
+"""
+Extracts WAV audio data from a binary file
+Can be used with game resource files, 
+where WAV audio is packed directly into binary files
+(like in Overlord game .pvp files)
 
-# The strcture of a WAV file is 'RIFF [header] data [data_size][audio_data (data_size bytes)]'
-# The script finds the 'RIFF' header, then the 'data' string,
-# [data_size] (4B) in little-endian
-# and just copies the next [data_size] bytes to a new file
+The strcture of a WAV file is 'RIFF [header] data [data_size][audio_data (data_size bytes)]'
+The script finds the 'RIFF' header, then the 'data' string,
+[data_size] (4B) in little-endian
+and just copies the next [data_size] bytes to a new file
 
-# Input data:
-#   files -> array of paths to binary files
-#   out_dir -> path to the output folder
-# Paths can be absolute (c:\folder...) or relative to the script location
-# The output WAV files are named according to the pattern 'audio_001.wav'
-
+Input data:
+  files -> array of paths to binary files
+  out_dir -> path to the output folder
+Paths can be absolute (c:\folder...) or relative to the script location
+The output WAV files are named according to the pattern 'audio_001.wav'
+"""
 import os
 
 files = [

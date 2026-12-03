@@ -1,5 +1,6 @@
-# Copies files from multiple folders to single folder
-
+"""
+Copies files from multiple folders to single folder
+"""
 import os
 import shutil
 

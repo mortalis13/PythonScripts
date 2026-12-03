@@ -1,6 +1,7 @@
-# Recursively scans a directory and writes its structure to a text file
-# Set the 'from_path' and 'out_path' variables before running
-
+"""
+Recursively scans a directory and writes its structure to a text file
+Set the 'from_path' and 'out_path' variables before running
+"""
 import os
 import traceback
 

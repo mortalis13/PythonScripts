@@ -1,10 +1,11 @@
-# Splits an audio file (FLAC, APE or WAV) using a CUE list
-# (a .cue file next to an audio file)
+"""
+Splits an audio file (FLAC, APE or WAV) using a CUE list
+(a .cue file next to an audio file)
 
-# Call as:
-#   python cue_split.py [OPTIONS] "file.cue"
-# OPTIONS: -d, -f -> (target dir, format)
-
+Call as:
+ python cue_split.py [OPTIONS] "file.cue"
+OPTIONS: -d, -f -> (target dir, format)
+"""
 import os
 import sys
 import datetime

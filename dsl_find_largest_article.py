@@ -1,5 +1,6 @@
-# Finds artcle with max body size in a DSL dictionary
-
+"""
+Finds artcle with max body size in a DSL dictionary
+"""
 dictionary = 'data/EsEn_Vox_School.dsl'
 
 def run():

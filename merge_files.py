@@ -1,5 +1,6 @@
-# Combines text files from a folder
-
+"""
+Combines text files from a folder
+"""
 from modules.file_system_functions import *
 
 path = 'c:/logs'

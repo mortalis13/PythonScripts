@@ -1,8 +1,9 @@
-# Merges files into single PDF
-# Input files are separate PDFs or images
+"""
+Merges files into single PDF
+Input files are separate PDFs or images
 
-# pip install fpdf pypdf2 Pillow
-
+pip install fpdf pypdf2 Pillow
+"""
 import os
 import shutil
 

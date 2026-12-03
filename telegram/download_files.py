@@ -1,7 +1,10 @@
-# Downloads all files with an extension from a channel
-# 
-# "sync" import is needed for the correct client functioning
+"""
+Downloads all files with an extension from a channel
 
+"sync" import is needed for the correct client functioning
+
+pip install telethon
+"""
 from telethon import TelegramClient, sync
 
 channel_id = -100123123123  # Get with IDBot

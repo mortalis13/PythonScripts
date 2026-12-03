@@ -1,6 +1,7 @@
-# Gets app names and package names from .apk files in a folder
-# using aapt tool from Android SDK build tools
-
+"""
+Gets app names and package names from .apk files in a folder
+using aapt tool from Android SDK build tools
+"""
 import os
 import subprocess
 from dataclasses import dataclass

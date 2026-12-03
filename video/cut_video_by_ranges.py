@@ -1,6 +1,8 @@
-# Extracts selected chunks from a video and merges them into a new video file
-# (uses ffmpeg)
+"""
+Extracts selected chunks from a video and merges them into a new video file
 
+Requirements: ffmpeg
+"""
 import subprocess
 import os
 

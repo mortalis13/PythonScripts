@@ -1,5 +1,6 @@
-# Writes flat file tree to a text file
-
+"""
+Writes flat file tree to a text file
+"""
 import os
 
 from_path = 'd:/'

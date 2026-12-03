@@ -1,8 +1,9 @@
-# Extracts a list of Java 'import' statements
-# from all .java files in a folder and its subfolders
+"""
+Extracts a list of Java 'import' statements
+from all .java files in a folder and its subfolders
 
-# pip install chardet
-
+pip install chardet
+"""
 import re, traceback
 import chardet
 

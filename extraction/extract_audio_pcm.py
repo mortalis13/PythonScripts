@@ -1,8 +1,9 @@
-# Extracts audio samples from a .wav file
-# and writes them as a Python list
+"""
+Extracts audio samples from a .wav file
+and writes them as a Python list
 
-# pip install scipy matplotlib
-
+pip install scipy matplotlib
+"""
 import math
 
 import scipy.io.wavfile as wavfile

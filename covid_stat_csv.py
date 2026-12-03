@@ -1,11 +1,16 @@
-# Show statistics on COVID-19 spread and build a chart
-# Uses the 'countries' list as input data (change/add country names and number of last values to show in chart)
-# Data Source: https://github.com/CSSEGISandData/COVID-19/tree/master/csse_covid_19_data/csse_covid_19_time_series
+"""
+Show statistics on COVID-19 spread and build a chart
+Uses the 'countries' list as input data (change/add country names and number of last values to show in chart)
+Data Source: https://github.com/CSSEGISandData/COVID-19/tree/master/csse_covid_19_data/csse_covid_19_time_series
 
-import csv, requests, os
+pip install xlsxwriter requests
+"""
+import csv, os
 from datetime import datetime
 from io import StringIO
 from io import BytesIO
+
+import requests
 import xlsxwriter
 
 countries = [

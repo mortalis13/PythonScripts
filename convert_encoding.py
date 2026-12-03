@@ -1,5 +1,6 @@
-# Converts encodings in files inside a directory
-
+"""
+Converts encodings in files inside a directory
+"""
 from modules.file_system_functions import *
 
 root = 'c:/files'

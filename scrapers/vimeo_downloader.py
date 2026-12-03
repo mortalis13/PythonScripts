@@ -1,7 +1,8 @@
-# Downloads a mp4 video from vimeo.com
+"""
+Downloads a mp4 video from vimeo.com
 
-# pip install requests tqdm
-
+pip install requests tqdm
+"""
 import base64
 import re
 

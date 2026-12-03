@@ -1,7 +1,10 @@
-# Github Copilot REST tester
-# Put the token from AppData\Local\github-copilot\apps.json :: oauth_token
-# to .copilot_token
+"""
+Github Copilot REST tester
+Put the token from AppData\\Local\\github-copilot\\apps.json :: oauth_token
+to .copilot_token
 
+pip install requests
+"""
 import json
 import requests
 

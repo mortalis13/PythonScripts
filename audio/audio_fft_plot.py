@@ -1,8 +1,9 @@
-# Generates a sine wave or extracts signal from a wav file
-# and plots the waveform and spectrum after applying FFT from NumPy
+"""
+Generates a sine wave or extracts signal from a wav file
+and plots the waveform and spectrum after applying FFT from NumPy
 
-# pip install numpy scipy matplotlib
-
+pip install numpy scipy matplotlib
+"""
 import numpy as np
 from scipy.io import wavfile
 

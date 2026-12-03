@@ -1,9 +1,11 @@
-# Sends an email
+"""
+Sends an email
 
-# Preparation, from https://developers.google.com/gmail/api/quickstart/python
-# >> pip install --upgrade google-api-python-client google-auth-httplib2 google-auth-oauthlib
-# Download 'credentials.json' from 'https://console.developers.google.com -> Credentials -> OAuth'
+Preparation: https://developers.google.com/gmail/api/quickstart/python
+Download 'credentials.json' from 'https://console.developers.google.com -> Credentials -> OAuth'
 
+pip install --upgrade google-api-python-client google-auth-httplib2 google-auth-oauthlib
+"""
 import os.path
 import pickle
 import base64

@@ -1,9 +1,10 @@
-# Renames files in a folder by detecting full name from partial text
-# For example, a file like "critical-thinking-education-students"
-# would be matched to "Critical Thinking for Education Students: How to Argue, Analyse and Reflect" from a provided mapping list
+"""
+Renames files in a folder by detecting full name from partial text
+For example, a file like "critical-thinking-education-students"
+would be matched to "Critical Thinking for Education Students: How to Argue, Analyse and Reflect" from a provided mapping list
 
-# pip install rapidfuzz
-
+pip install rapidfuzz
+"""
 import os
 import re
 

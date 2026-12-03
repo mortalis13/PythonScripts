@@ -1,6 +1,7 @@
-# Gets dictionary headwords from a list of DSL dictionary files
-# Headwords are not indented with tabs/spaces (as article bodies are)
-
+"""
+Gets dictionary headwords from a list of DSL dictionary files
+Headwords are not indented with tabs/spaces (as article bodies are)
+"""
 files = [
   'data/EsEn_Vox_School.dsl',
 ]

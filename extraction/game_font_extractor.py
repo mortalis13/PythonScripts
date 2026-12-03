@@ -1,8 +1,9 @@
-# Extracts fonts from the Assassin's Creed game data
-# Use a tool that extracts the corresponding data file (e.g. Ubisoft Forge and Data tools by Delutto)
-# and follow this chain:
-# Game_Folder -> DataPC.forge -> 114-Game Bootstrap Settings.data -> 40-Font Manager ACVI.1641561018
-
+"""
+Extracts fonts from the Assassin's Creed game data
+Use a tool that extracts the corresponding data file (e.g. Ubisoft Forge and Data tools by Delutto)
+and follow this chain:
+Game_Folder -> DataPC.forge -> 114-Game Bootstrap Settings.data -> 40-Font Manager ACVI.1641561018
+"""
 import os
 
 data_path = '../data/40-Font Manager ACVI.1641561018'

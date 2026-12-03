@@ -1,5 +1,6 @@
-# Replaces a string in all files in a folder
-
+"""
+Replaces a string in all files in a folder
+"""
 from modules.file_system_functions import *
 
 path = 'c:/project'

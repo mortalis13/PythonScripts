@@ -1,9 +1,10 @@
-# Manual calculation of FFT using basic formulas
-# Prints frequency bands (bins) and corresponding magnitudes
-# as well as the calculated magnitude for the selected frequency value (FR)
+"""
+Manual calculation of FFT using basic formulas
+Prints frequency bands (bins) and corresponding magnitudes
+as well as the calculated magnitude for the selected frequency value (FR)
 
-# pip install numpy
-
+pip install numpy
+"""
 import math
 import cmath
 

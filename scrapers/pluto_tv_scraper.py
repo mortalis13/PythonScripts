@@ -1,42 +1,42 @@
-# Tools for processing Pluto TV channel streams
+"""
+Tools for processing Pluto TV channel streams
 
-# [Get channels]
-# Finds all channels from Pluto TV by location
-# and save the data to a JSON file grouped by categories, with channels names and URLs
+[Get channels]
+Finds all channels from Pluto TV by location
+and save the data to a JSON file grouped by categories, with channels names and URLs
 
-# The GEO_IP value has to be adjusted according to the location
-# It can be ontained from a VPN connection of proxy IP lists
+The GEO_IP value has to be adjusted according to the location
+It can be ontained from a VPN connection of proxy IP lists
 
-# [Get streams playlist]
-# Creates a m3u playlist from Pluto TV channels data
-# The input data JSON file is formed by get_pluto_channels.py
-# with the format {"category": {"channel_name": "stream_url"}}
-# Example:
-# {
-#   "Action": {
-#     "21 Jump Street": "https://pluto.tv/live-tv/686cffbf3ffa5e0c91cdcfb3",
-#   }
-# }
+[Get streams playlist]
+Creates a m3u playlist from Pluto TV channels data
+The input data JSON file is formed by get_pluto_channels.py
+with the format {"category": {"channel_name": "stream_url"}}
+Example:
+{
+  "Action": {
+    "21 Jump Street": "https://pluto.tv/live-tv/686cffbf3ffa5e0c91cdcfb3",
+  }
+}
 
-# In some connections, the additional header passed to the streamlink executable,
-# that specifies the destination country IP might work,
-# but its results are unstable
-# --http-header", f"X-Forwarded-For=IP
+In some connections, the additional header passed to the streamlink executable,
+that specifies the destination country IP might work,
+but its results are unstable
+--http-header", f"X-Forwarded-For=IP
 
-# More consistent result is archieved by running the script under a direct VPN connection
+More consistent result is archieved by running the script under a direct VPN connection
 
-# Requirements:
-# pip install requests
-# https://streamlink.github.io/install.html
-
-
+Requirements:
+pip install requests
+https://streamlink.github.io/install.html
+"""
 import json
 import re
 import subprocess
 
-from collections import defaultdict
-
 import requests
+
+from collections import defaultdict
 
 US = 'us'
 DE = 'de'

@@ -1,8 +1,9 @@
-# Basic usage of Tumblr API
-# https://www.tumblr.com/docs/en/api/v2
+"""
+Basic usage of Tumblr API
+https://www.tumblr.com/docs/en/api/v2
 
-# pip install requests
-
+pip install requests
+"""
 import json
 import requests
 

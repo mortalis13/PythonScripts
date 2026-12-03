@@ -1,7 +1,8 @@
-# Duplicates directory structure without copying files physically
-# Adds files size to the their names
-# Set the 'from_path' and 'out_path' variables before running
-
+"""
+Duplicates directory structure without copying files physically
+Adds files size to the their names
+Set the 'from_path' and 'out_path' variables before running
+"""
 import os
 import stat
 import traceback

@@ -1,11 +1,11 @@
-# Retrieves information from a RSS feed and sends an email with the parsed data
+"""
+Retrieves information from a RSS feed and sends an email with the parsed data
 
-# Preparation, from https://developers.google.com/gmail/api/quickstart/python
-# >> pip install --upgrade google-api-python-client google-auth-httplib2 google-auth-oauthlib
-# Download 'credentials.json' from 'https://console.developers.google.com -> Credentials -> OAuth'
+Preparation, from https://developers.google.com/gmail/api/quickstart/python
+Download 'credentials.json' from 'https://console.developers.google.com -> Credentials -> OAuth'
 
-# pip install feedparser
-
+pip install --upgrade google-api-python-client google-auth-httplib2 google-auth-oauthlib feedparser
+"""
 import feedparser
 import time
 

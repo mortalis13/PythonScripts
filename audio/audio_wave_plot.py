@@ -1,7 +1,8 @@
-# Plots a waveform of an audio .wav file
+"""
+Plots a waveform of an audio .wav file
 
-# pip install scipy matplotlib
-
+pip install scipy matplotlib
+"""
 import matplotlib.pyplot as plt
 from scipy.io import wavfile
 

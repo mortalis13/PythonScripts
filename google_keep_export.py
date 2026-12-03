@@ -1,18 +1,22 @@
-# Exports Google Keep notes to a text file
+"""
+Exports Google Keep notes to a text file
 
-# Based on 'https://github.com/kiwiz/gkeepapi'
-# and 'https://stackoverflow.com/questions/22832104/how-can-i-see-hidden-app-data-in-google-drive/36487545#36487545'
+Based on 'https://github.com/kiwiz/gkeepapi'
+and 'https://stackoverflow.com/questions/22832104/how-can-i-see-hidden-app-data-in-google-drive/36487545#36487545'
 
-# Enable account access for the Google account
-# https://accounts.google.com/b/0/DisplayUnlockCaptcha
+Enable account access for the Google account
+https://accounts.google.com/b/0/DisplayUnlockCaptcha
 
-# pip install urllib3==1.25.11 requests pycryptodomex
-
+pip install urllib3==1.25.11 requests pycryptodomex
+"""
 import base64, hashlib, binascii
-import requests, webbrowser, uuid
+import webbrowser, uuid
 
 from datetime import datetime
 from getpass import getpass
+
+import requests
+
 from Cryptodome.PublicKey import RSA
 from Cryptodome.Cipher import PKCS1_OAEP
 

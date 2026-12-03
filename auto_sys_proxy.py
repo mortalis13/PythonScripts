@@ -1,15 +1,16 @@
-# Searches a list of proxies,
-# checks active IPs and sets system proxy via Windows Registry
-# This reflects the 'Proxy server' section in the 
-# 'Control Panel -> Internet Options -> Connections -> LAN Settings'
+"""
+Searches a list of proxies,
+checks active IPs and sets system proxy via Windows Registry
+This reflects the 'Proxy server' section in the 
+'Control Panel -> Internet Options -> Connections -> LAN Settings'
 
+pip install pyquery requests
+"""
 import os
 import winreg
+
 import requests
-
 from pyquery import PyQuery as pq
-
-# pip install requests pyquery
 
 def get_proxy_list(https_only=True):
   res = []

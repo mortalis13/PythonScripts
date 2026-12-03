@@ -1,7 +1,8 @@
-# Writes sine wave data to a wav file
+"""
+Writes sine wave data to a wav file
 
-# pip install numpy scipy
-
+pip install numpy scipy
+"""
 import numpy as np
 from scipy.io import wavfile
 

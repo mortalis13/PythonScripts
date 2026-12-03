@@ -1,9 +1,10 @@
-# Process zip, zip-like, rar archives:
-# Filter zip files containing a file name
-# Unpack a RAR archive
+"""
+Process zip, zip-like, rar archives:
+Filter zip files containing a file name
+Unpack a RAR archive
 
-# pip install rarfile
-
+pip install rarfile
+"""
 import os
 import zipfile
 import rarfile

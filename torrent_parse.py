@@ -1,7 +1,8 @@
-# Parses .torrent files and writes the structure to a text file
+"""
+Parses .torrent files and writes the structure to a text file
 
-# pip install torrent_parser
-
+pip install torrent_parser
+"""
 import os
 import sys
 

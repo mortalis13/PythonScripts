@@ -1,7 +1,8 @@
-# Plays a sine wave
+"""
+Plays a sine wave
 
-# pip install numpy pyaudio
-
+pip install numpy pyaudio
+"""
 import numpy as np
 import pyaudio
 

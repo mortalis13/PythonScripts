@@ -1,7 +1,8 @@
-# Downloads audio from Video Game Music website https://downloads.khinsider.com
+"""
+Downloads audio from Video Game Music website https://downloads.khinsider.com
 
-# pip install requests beautifulsoup4 playwright
-
+pip install requests beautifulsoup4 playwright
+"""
 import os
 import time
 import random

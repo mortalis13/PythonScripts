@@ -1,12 +1,13 @@
-# Downloads tabs from metaltabs.org
-# Goes through bands by alphabet, their albums, 
-# takes all available tabs links and adds /dl to them, 
-# those which are downloadable will be saved (gpx, gp, gp#, ptb), 
-# some text tabs can be downloaded, some not.
-# Set PARSE_LETTERS to a list of band letters to process
+"""
+Downloads tabs from metaltabs.org
+Goes through bands by alphabet, their albums, 
+takes all available tabs links and adds /dl to them, 
+those which are downloadable will be saved (gpx, gp, gp#, ptb), 
+some text tabs can be downloaded, some not.
+Set PARSE_LETTERS to a list of band letters to process
 
-# pip install requests pyquery
-
+pip install requests pyquery
+"""
 import os, re
 
 import requests
