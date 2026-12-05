@@ -18,6 +18,22 @@ A suite of **Python** scripts for various tasks:
 - `game_font_extractor` - Extracts fonts from the Assassin's Creed game data
 - `wav_extractor` - Extracts WAV audio data from a binary file
 
+`/fileops`
+  - `archive_process` - Scans ZIP files and gets their content  
+  - `convert_encoding` - Converts text encoding for all files in a folder  
+  - `copy_files` - Batch copies files with a filter  
+  - `directory_structure_duplicate` - Makes a duplicate of a folder tree without copying files  
+  - `dump_directory` - Recursively scans a directory and writes its structure to a text file  
+  - `dump_files` - Generates a flat files list for a directory  
+  - `ftp_list` - Gets a list of files in FTP directories  
+  - `fuzzy_rename` - Renames files in a folder by mapping full name to a partial text
+  - `merge_files` - Combines multiple files into one  
+  - `multi_rename` - Renames multiple files using a naming map  
+  - `pdf_merge` - Combines multiple PDF or image files  
+  - `pdf_process` - Extracts information from a PDF file  
+  - `randomize_album` - Selects a random music album and copies it  
+  - `replace_string_in_files` - Replaces a string in all text files in a folder  
+
 `/scrapers`
 - `amazon_deals_scraper` - Extracts promotions from Amazon by a set of parameters
 - `amazon_search` - Searches Amazon marketplace by keywords and exports the result
@@ -55,27 +71,13 @@ A suite of **Python** scripts for various tasks:
 ---
 
 `apk_names` - Gets app names from APK files in a folder  
-`archive_process` - Scans ZIP files and gets their content  
 `auto_sys_proxy` - Sets system proxy from a dynamically retrieved proxies list  
-`convert_encoding` - Converts text encoding for all files in a folder  
-`copy_files` - Batch copies files with a filter  
 `covid_stat_csv` - Shows world statistics on COVID-19 spread  
-`directory_structure_duplicate` - Makes a duplicate of a folder tree without copying files  
-`dump_directory` - Recursively scans a directory and writes its structure to a text file  
-`dump_files` - Generates a flat files list for a directory  
-`ftp_list` - Gets a list of files in FTP directories  
-`fuzzy_rename` - Renames files in a folder by mapping full name to a partial text
 `get_java_imports` - Extracts Java imports from a directory  
 `gmail_api_remove_unread` - Removes unread messages from a Gmail account using Gmail API  
 `gmail_api_send` - Sends an email using Gmail API  
 `google_keep_export` - Exports Google Keep notes to a text file  
 `google_search` - Downloads a page with Google search results
-`merge_files` - Combines multiple files into one  
-`multi_rename` - Renames multiple files using a naming map  
-`pdf_merge` - Combines multiple PDF or image files  
-`pdf_process` - Extracts information from a PDF file  
-`randomize_album` - Selects a random music album and copies it  
-`replace_string_in_files` - Replaces a string in all text files in a folder  
 `rss_service` - Retrieves information from a RSS feed and sends an email with the parsed data  
 `torrent_parse` - Extracts a torrent file contents to a text file  
 `tumblr_api` - Basic usage of Tumblr API  
