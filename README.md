@@ -19,20 +19,23 @@ A suite of **Python** scripts for various tasks:
 - `wav_extractor` - Extracts WAV audio data from a binary file
 
 `/fileops`
-  - `archive_process` - Scans ZIP files and gets their content  
-  - `convert_encoding` - Converts text encoding for all files in a folder  
-  - `copy_files` - Batch copies files with a filter  
-  - `directory_structure_duplicate` - Makes a duplicate of a folder tree without copying files  
-  - `dump_directory` - Recursively scans a directory and writes its structure to a text file  
-  - `dump_files` - Generates a flat files list for a directory  
-  - `ftp_list` - Gets a list of files in FTP directories  
+  - `archive_process` - Scans ZIP files and gets their content
+  - `convert_encoding` - Converts text encoding for all files in a folder
+  - `copy_files` - Batch copies files with a filter
+  - `directory_structure_duplicate` - Makes a duplicate of a folder tree without copying files
+  - `dump_directory` - Recursively scans a directory and writes its structure to a text file
+  - `dump_files` - Generates a flat files list for a directory
+  - `find_string_in_files` - Finds text by a pattern in all files from a directory
+  - `ftp_list` - Gets a list of files in FTP directories
   - `fuzzy_rename` - Renames files in a folder by mapping full name to a partial text
-  - `merge_files` - Combines multiple files into one  
-  - `multi_rename` - Renames multiple files using a naming map  
-  - `pdf_merge` - Combines multiple PDF or image files  
-  - `pdf_process` - Extracts information from a PDF file  
-  - `randomize_album` - Selects a random music album and copies it  
-  - `replace_string_in_files` - Replaces a string in all text files in a folder  
+  - `merge_files` - Combines multiple files into one
+  - `multi_rename` - Renames multiple files using a naming map
+  - `pdf_merge` - Combines multiple PDF or image files
+  - `pdf_process` - Extracts information from a PDF file
+  - `randomize_album` - Selects a random music album and copies it
+  - `rename_files_from_list` - Renames all files in a folder
+  - `rename_fix_encoding` - Fixes encoding in file names from a folder
+  - `replace_string_in_files` - Replaces a string in all text files in a folder
 
 `/scrapers`
 - `amazon_deals_scraper` - Extracts promotions from Amazon by a set of parameters
@@ -51,10 +54,10 @@ A suite of **Python** scripts for various tasks:
 - `web_scraper` - Generic web scraper template
 
 `/video`
-- `cut_video_by_ranges` - Extracts selected chunks from a video and merges them into a new video file  
+- `cut_video_by_ranges` - Extracts selected chunks from a video and merges them into a new video file
 - `m3u8_downloader` - Downloads an HLS (m3u8) stream and merges its segments into a single video file
 - `m3u_process` - Multiple tools to process or get data from m3u playlists
-- `youtube_api` - Gets information from YouTube channels  
+- `youtube_api` - Gets information from YouTube channels
 
 `/ai`
 - `copilot_rest` - Github Copilot REST tester
@@ -77,7 +80,7 @@ A suite of **Python** scripts for various tasks:
 `gmail_api_remove_unread` - Removes unread messages from a Gmail account using Gmail API  
 `gmail_api_send` - Sends an email using Gmail API  
 `google_keep_export` - Exports Google Keep notes to a text file  
-`google_search` - Downloads a page with Google search results
+`google_search` - Downloads a page with Google search results  
 `rss_service` - Retrieves information from a RSS feed and sends an email with the parsed data  
 `torrent_parse` - Extracts a torrent file contents to a text file  
 `tumblr_api` - Basic usage of Tumblr API  
@@ -85,5 +88,5 @@ A suite of **Python** scripts for various tasks:
 
 
 ## Notes
-For the scripts using the common modules, run them from the root folder as `python -m folder.script` so the modules are loaded correctly.  
+To run a script that imports a shared local module (`from modules...`), call it from the root folder as `python -m folder.script`.  
 For example: `python -m audio.audio_tag_copy`
