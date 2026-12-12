@@ -1,4 +1,4 @@
-import os, re
+import re
 
 def regex_search(text, pat, group=False, match_case=False):
   match = re.search(pat, text)

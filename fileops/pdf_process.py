@@ -1,5 +1,5 @@
 """
-Retreives author and subject metadata from PDF files
+Retrieves author and subject metadata from PDF files
 and renames files according to a pattern
 
 pip install pdfminer

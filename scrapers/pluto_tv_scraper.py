@@ -6,7 +6,7 @@ Finds all channels from Pluto TV by location
 and save the data to a JSON file grouped by categories, with channels names and URLs
 
 The GEO_IP value has to be adjusted according to the location
-It can be ontained from a VPN connection of proxy IP lists
+It can be obtained from a VPN connection of proxy IP lists
 
 [Get streams playlist]
 Creates a m3u playlist from Pluto TV channels data
@@ -24,7 +24,7 @@ that specifies the destination country IP might work,
 but its results are unstable
 --http-header", f"X-Forwarded-For=IP
 
-More consistent result is archieved by running the script under a direct VPN connection
+More consistent result is achieved by running the script under a direct VPN connection
 
 Requirements:
 pip install requests

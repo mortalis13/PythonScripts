@@ -4,7 +4,7 @@ Can be used with game resource files,
 where WAV audio is packed directly into binary files
 (like in Overlord game .pvp files)
 
-The strcture of a WAV file is 'RIFF [header] data [data_size][audio_data (data_size bytes)]'
+The structure of a WAV file is 'RIFF [header] data [data_size][audio_data (data_size bytes)]'
 The script finds the 'RIFF' header, then the 'data' string,
 [data_size] (4B) in little-endian
 and just copies the next [data_size] bytes to a new file

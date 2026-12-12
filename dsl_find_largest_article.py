@@ -1,5 +1,5 @@
 """
-Finds artcle with max body size in a DSL dictionary
+Finds an article with max body size in a DSL dictionary
 """
 dictionary = 'data/EsEn_Vox_School.dsl'
 
