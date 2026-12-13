@@ -73,18 +73,18 @@ A suite of **Python** scripts for various tasks:
 
 ---
 
-`apk_names` - Gets app names from APK files in a folder  
-`auto_sys_proxy` - Sets system proxy from a dynamically retrieved proxies list  
-`covid_stat_csv` - Shows world statistics on COVID-19 spread  
-`get_java_imports` - Extracts Java imports from a directory  
-`gmail_api_remove_unread` - Removes unread messages from a Gmail account using Gmail API  
-`gmail_api_send` - Sends an email using Gmail API  
-`google_keep_export` - Exports Google Keep notes to a text file  
-`google_search` - Downloads a page with Google search results  
-`rss_service` - Retrieves information from a RSS feed and sends an email with the parsed data  
-`torrent_parse` - Extracts a torrent file contents to a text file  
-`tumblr_api` - Basic usage of Tumblr API  
-`win_daily_uptime` - Prints total Windows uptime by day  
+- `apk_names` - Gets app names from APK files in a folder
+- `auto_sys_proxy` - Sets system proxy from a dynamically retrieved proxies list
+- `covid_stat_csv` - Shows world statistics on COVID-19 spread
+- `get_java_imports` - Extracts Java imports from a directory
+- `gmail_api_remove_unread` - Removes unread messages from a Gmail account using Gmail API
+- `gmail_api_send` - Sends an email using Gmail API
+- `google_keep_export` - Exports Google Keep notes to a text file
+- `google_search` - Downloads a page with Google search results
+- `rss_service` - Retrieves information from a RSS feed and sends an email with the parsed data
+- `torrent_parse` - Extracts a torrent file contents to a text file
+- `tumblr_api` - Basic usage of Tumblr API
+- `win_daily_uptime` - Prints total Windows uptime by day
 
 
 ## Notes
